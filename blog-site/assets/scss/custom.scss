@@ -5,3 +5,8 @@ article.main-article {
 .article-list article {
     border-radius: 20px;
 }
+
+/* 去掉正文标题左侧的竖线（同时保持标题与正文左对齐） */
+.article-content {
+    --heading-border-size: 0;
+}
