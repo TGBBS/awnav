@@ -9,4 +9,13 @@ article.main-article {
 /* 去掉正文标题左侧的竖线（同时保持标题与正文左对齐） */
 .article-content {
     --heading-border-size: 0;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        border-inline-start: none;
+    }
 }
