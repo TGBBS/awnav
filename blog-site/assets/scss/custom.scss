@@ -6,9 +6,12 @@ article.main-article {
     border-radius: 20px;
 }
 
-/* 去掉正文标题左侧的竖线（同时保持标题与正文左对齐） */
+/* 去掉正文标题左侧的竖线（保持标题与正文左对齐）
+   注意：这里必须写 0px 而不是 0 —— 主题用
+   calc(var(--card-padding) - var(--heading-border-size)) 算内边距，
+   calc 里长度不能减不带单位的数字，写 0 会导致内边距失效、标题贴边 */
 .article-content {
-    --heading-border-size: 0;
+    --heading-border-size: 0px;
 
     h1,
     h2,
