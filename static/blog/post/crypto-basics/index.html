@@ -199,7 +199,43 @@
     </ol>
 </aside>
 
-    
+    <aside class="sidebar right-sidebar sticky">
+        
+            
+                
+    <section class="widget archives">
+        <div class="widget-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-hash" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z"/>
+  <line x1="5" y1="9" x2="19" y2="9" />
+  <line x1="5" y1="15" x2="19" y2="15" />
+  <line x1="11" y1="4" x2="7" y2="20" />
+  <line x1="17" y1="4" x2="13" y2="20" />
+</svg>
+
+
+
+        </div>
+        <h2 class="widget-title section-title"></h2>
+        
+        <div class="widget--toc">
+            <nav class="toc-nav" id="TableOfContents">
+                
+  <ul>
+    <li><a href="#区块">区块</a></li>
+    <li><a href="#哈希--数字指纹">哈希 = 数字指纹</a></li>
+    <li><a href="#共识--记账权怎么分">共识 = 记账权怎么分</a></li>
+    <li><a href="#pow--pos">PoW / PoS</a></li>
+  </ul>
+
+            </nav>
+        </div>
+    </section>
+
+            
+        
+    </aside>
+
 
             <main class="main full-width">
     <article class="main-article">
@@ -280,18 +316,39 @@
 </header>
 
     
+    <aside class="article-toc">
+        <details>
+            <summary>
+                <div class="article-toc-title">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 6l6 6l-6 6" /></svg>
+                    <span></span>
+                </div>
+            </summary>
+            <nav class="toc-nav">
+                
+  <ul>
+    <li><a href="#区块">区块</a></li>
+    <li><a href="#哈希--数字指纹">哈希 = 数字指纹</a></li>
+    <li><a href="#共识--记账权怎么分">共识 = 记账权怎么分</a></li>
+    <li><a href="#pow--pos">PoW / PoS</a></li>
+  </ul>
+
+            </nav>
+        </details>
+    </aside>
+    
 
     <section class="article-content">
     
     
-    <h1 id="区块"><a href="#%e5%8c%ba%e5%9d%97" class="header-anchor"></a>区块
-</h1><p>一页账本：区块头（前块哈希、时间戳、Nonce、Merkle 根）+ 区块体（几百到几千笔交易）</p>
-<h1 id="哈希--数字指纹"><a href="#%e5%93%88%e5%b8%8c--%e6%95%b0%e5%ad%97%e6%8c%87%e7%ba%b9" class="header-anchor"></a>哈希 = 数字指纹
-</h1><p>任何内容算出来都是固定长度的字符串（如 SHA-256 → 64 位十六进制），内容改一个字、指纹面目全非，且不可逆推。上面第一张图里&quot;前块哈希&quot;就是靠这个把账本锁死的</p>
-<h1 id="共识--记账权怎么分"><a href="#%e5%85%b1%e8%af%86--%e8%ae%b0%e8%b4%a6%e6%9d%83%e6%80%8e%e4%b9%88%e5%88%86" class="header-anchor"></a>共识 = 记账权怎么分
-</h1><p>全网几千个节点互不认识，需要一套所有人都认的规则选出&quot;这一页谁来写&quot;，同时防止有人把同一笔钱花两次（双花）</p>
-<h1 id="pow--pos"><a href="#pow--pos" class="header-anchor"></a>PoW / PoS
-</h1><p>PoW：拼算力 —— 矿机穷举 Nonce 找到符合条件的哈希就获得记账权，成本是电费（BTC，出块约 10 分钟）</p>
+    <h2 id="区块"><a href="#%e5%8c%ba%e5%9d%97" class="header-anchor"></a>区块
+</h2><p>一页账本：区块头（前块哈希、时间戳、Nonce、Merkle 根）+ 区块体（几百到几千笔交易）</p>
+<h2 id="哈希--数字指纹"><a href="#%e5%93%88%e5%b8%8c--%e6%95%b0%e5%ad%97%e6%8c%87%e7%ba%b9" class="header-anchor"></a>哈希 = 数字指纹
+</h2><p>任何内容算出来都是固定长度的字符串（如 SHA-256 → 64 位十六进制），内容改一个字、指纹面目全非，且不可逆推。上面第一张图里&quot;前块哈希&quot;就是靠这个把账本锁死的</p>
+<h2 id="共识--记账权怎么分"><a href="#%e5%85%b1%e8%af%86--%e8%ae%b0%e8%b4%a6%e6%9d%83%e6%80%8e%e4%b9%88%e5%88%86" class="header-anchor"></a>共识 = 记账权怎么分
+</h2><p>全网几千个节点互不认识，需要一套所有人都认的规则选出&quot;这一页谁来写&quot;，同时防止有人把同一笔钱花两次（双花）</p>
+<h2 id="pow--pos"><a href="#pow--pos" class="header-anchor"></a>PoW / PoS
+</h2><p>PoW：拼算力 —— 矿机穷举 Nonce 找到符合条件的哈希就获得记账权，成本是电费（BTC，出块约 10 分钟）</p>
 <p>PoS：拼持币 —— 质押越多被选为验证者的概率越大，作恶直接罚没质押金，能耗降约 99%（ETH 2022 年&quot;合并&quot;后转向，出块约 12 秒）</p>
 
 </section>
