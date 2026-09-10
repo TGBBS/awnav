@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>基础 on AW Blog</title>
+        <link>https://awnav.com/blog/tags/%E5%9F%BA%E7%A1%80/</link>
+        <description>Recent content in 基础 on AW Blog</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-CN</language>
+        <lastBuildDate>Fri, 11 Sep 2026 00:10:00 +0800</lastBuildDate><atom:link href="https://awnav.com/blog/tags/%E5%9F%BA%E7%A1%80/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>加密基础：认识区块 / 哈希 / 共识 / PoW 与 PoS</title>
+            <link>https://awnav.com/blog/post/crypto-basics/</link>
+            <pubDate>Fri, 11 Sep 2026 00:10:00 +0800</pubDate>
+            <guid>https://awnav.com/blog/post/crypto-basics/</guid>
+            <description>&lt;h2 id=&#34;区块&#34;&gt;&lt;a href=&#34;#%e5%8c%ba%e5%9d%97&#34; class=&#34;header-anchor&#34;&gt;&lt;/a&gt;区块&#xA;&lt;/h2&gt;&lt;p&gt;一页账本：区块头（前块哈希、时间戳、Nonce、Merkle 根）+ 区块体（几百到几千笔交易）&lt;/p&gt;&#xA;&lt;h2 id=&#34;哈希--数字指纹&#34;&gt;&lt;a href=&#34;#%e5%93%88%e5%b8%8c--%e6%95%b0%e5%ad%97%e6%8c%87%e7%ba%b9&#34; class=&#34;header-anchor&#34;&gt;&lt;/a&gt;哈希 = 数字指纹&#xA;&lt;/h2&gt;&lt;p&gt;任何内容算出来都是固定长度的字符串（如 SHA-256 → 64 位十六进制），内容改一个字、指纹面目全非，且不可逆推。上面第一张图里&amp;quot;前块哈希&amp;quot;就是靠这个把账本锁死的&lt;/p&gt;&#xA;&lt;h2 id=&#34;共识--记账权怎么分&#34;&gt;&lt;a href=&#34;#%e5%85%b1%e8%af%86--%e8%ae%b0%e8%b4%a6%e6%9d%83%e6%80%8e%e4%b9%88%e5%88%86&#34; class=&#34;header-anchor&#34;&gt;&lt;/a&gt;共识 = 记账权怎么分&#xA;&lt;/h2&gt;&lt;p&gt;全网几千个节点互不认识，需要一套所有人都认的规则选出&amp;quot;这一页谁来写&amp;quot;，同时防止有人把同一笔钱花两次（双花）&lt;/p&gt;&#xA;&lt;h2 id=&#34;pow--pos&#34;&gt;&lt;a href=&#34;#pow--pos&#34; class=&#34;header-anchor&#34;&gt;&lt;/a&gt;PoW / PoS&#xA;&lt;/h2&gt;&lt;p&gt;PoW：拼算力 —— 矿机穷举 Nonce 找到符合条件的哈希就获得记账权，成本是电费（BTC，出块约 10 分钟）&lt;/p&gt;&#xA;&lt;p&gt;PoS：拼持币 —— 质押越多被选为验证者的概率越大，作恶直接罚没质押金，能耗降约 99%（ETH 2022 年&amp;quot;合并&amp;quot;后转向，出块约 12 秒）&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>
