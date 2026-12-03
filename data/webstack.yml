@@ -27,12 +27,39 @@
       description: super资源库 查询群组、频道、影视、音乐或机器人
     - title: 神馬搜尋
       logo: /logos/smss.jpg
-      url: https://t.me/smss?start=spread_7337342691
+      url: https://t.me/smss?start=spread_7621030165
       description: 神马资源库 发送词语即可搜寻关联群组与频道资源，连续签到一週送2.88USDT
     - title: 快搜
       logo: /logos/kuai.jpg
-      url: https://t.me/kuaia?start=a_3DCGPXU
+      url: https://t.me/kuai?start=a_3I1D4LG
       description: 快搜资源库 发送词语即可搜寻关联群组与频道资源
+    - title: SOSO搜尋
+      url: https://t.me/soso?start=a_7621030165
+      description: SOSO资源库 发送关键词搜索群组、频道等资源
+    - title: UC搜尋
+      url: https://t.me/ucuc?start=a_7621030165
+      description: UC资源库 发送关键词搜索群组、频道、影片、音乐等资源
+    - title: JSJS搜尋
+      url: https://t.me/jsjs?start=refA6C94C7C
+      description: JSJS资源库 发送关键词搜寻群组、频道、影片等资源
+    - title: 萝卜搜尋
+      url: https://t.me/Robosearchbot?start=7621030165
+      description: 萝卜资源库 发送关键词搜索群组、频道、影片、音乐等资源
+    - title: 海搜
+      url: https://t.me/haisouxbot?start=a_7621030165
+      description: 海搜资源库 发送关键词搜索群组、频道、影片、音乐等资源
+    - title: 速搜
+      url: https://t.me/ssou?start=7621030165
+      description: 速搜资源库 发送关键词快速搜索群组、频道与热点资源
+    - title: 中文索引
+      url: https://t.me/TeleTop123Bot?start=7621030165
+      description: 中文索引机器人 发送关键词搜索中文群组与频道资源
+    - title: 狗搜
+      url: https://t.me/DogeIndexBot?start=DGB-725d34004bae467c91ec3daa005d23b4
+      description: 狗搜资源库 发送关键词搜索群组、频道、影片等资源
+    - title: JIMU搜尋
+      url: https://t.me/jimux?start=ref_7621030165
+      description: jimu资源库 发送关键词搜寻群组、频道、影片等资源
 - taxonomy: 搜索群组
   icon: fas fa-users fa-lg
   links:
