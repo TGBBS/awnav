@@ -1,6 +1,14 @@
 - taxonomy: 搜索机器人
   icon: fas fa-search fa-lg
   links:
+    - title: 快搜
+      logo: /logos/kuai.jpg
+      url: https://t.me/kuai?start=a_3I1D4LG
+      description: 快搜资源库 发送词语即可搜寻关联群组与频道资源
+    - title: 神馬搜尋
+      logo: /logos/smss.jpg
+      url: https://t.me/smss?start=spread_7621030165
+      description: 神马资源库 发送词语即可搜寻关联群组与频道资源，连续签到一週送2.88USDT
     - title: SOSO
       logo: /logos/soso_20.jpg
       url: https://t.me/souso?start=a_7621030165
@@ -25,14 +33,6 @@
       logo: /logos/super_search.jpg
       url: https://t.me/Super?start=ref-7337342691
       description: super资源库 查询群组、频道、影视、音乐或机器人
-    - title: 神馬搜尋
-      logo: /logos/smss.jpg
-      url: https://t.me/smss?start=spread_7621030165
-      description: 神马资源库 发送词语即可搜寻关联群组与频道资源，连续签到一週送2.88USDT
-    - title: 快搜
-      logo: /logos/kuai.jpg
-      url: https://t.me/kuai?start=a_3I1D4LG
-      description: 快搜资源库 发送词语即可搜寻关联群组与频道资源
     - title: SOSO搜尋
       url: https://t.me/soso?start=a_7621030165
       description: SOSO资源库 发送关键词搜索群组、频道等资源
