@@ -5,10 +5,6 @@
       logo: /logos/soso_20.jpg
       url: https://t.me/souso?start=a_7621030165
       description: SOSO资源库 发送关键词搜索，将"SOSO"新增到昵称，新增后立刻获得 0.5 U的空投，每天签到领取0.01至10U的随机奖励。
-    - title: 極搜JiSou
-      logo: /logos/jisou.jpg
-      url: https://t.me/jisou?start=a_7621030165
-      description: jisou资源库 发送关键词找到有趣的群、频道、影片、音乐、电影、新闻
     - title: 新币搜尋
       logo: /logos/新币搜索机器人.jpg
       url: https://t.me/xbso1?start=a_7337342691
@@ -59,7 +55,7 @@
     - title: 搜索资源群组
       logo: /logos/tg.jpg
       url: https://t.me/sousuozzss
-      description: 群中输入关键字，搜尋频道、群、热点、影片、音乐等资源-JIsou资源库
+      description: 群中输入关键字，搜尋频道、群、热点、影片、音乐等资源
 - taxonomy: 交易所
   icon: fas fa-chart-line fa-lg
   links:
@@ -2645,7 +2641,7 @@
     - title: 搜索资源群组
       logo: /logos/tg.jpg
       url: https://t.me/sousuozzss
-      description: 群中输入关键字，搜尋频道、群、热点、影片、音乐等资源-JIsou资源库
+      description: 群中输入关键字，搜尋频道、群、热点、影片、音乐等资源
     - title: 币安Binance
       logo: /logos/binance.png
       url: https://accounts.marketwebb.org/register?ref=HRVGDW7H
