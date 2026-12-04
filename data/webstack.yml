@@ -1,6 +1,9 @@
 - taxonomy: 搜索机器人
   icon: fas fa-search fa-lg
   links:
+    - title: 百萬日活資源搜尋
+      url: https://t.me/antSeekBot?start=ref_NzYyMTAzMDE2NQ
+      description: 百萬日活的資源搜尋機器人 發送關鍵詞搜尋群組、頻道等資源
     - title: 快搜
       logo: /logos/kuai.jpg
       url: https://t.me/kuai?start=a_3I1D4LG
